@@ -1,0 +1,197 @@
+ :root {
+     --primary-color: #3498db;
+     --success-color: #2ecc71;
+     --error-color: #e74c3c;
+     --warning-color: #f39c12;
+     --border-color: #ddd;
+     --background-color: #f9f9f9;
+ }
+
+ * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ body {
+     background-color: var(--background-color);
+     padding: 20px;
+     line-height: 1.6;
+ }
+
+ .container {
+     max-width: 800px;
+     margin: 0 auto;
+     background-color: white;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+ }
+
+ h1 {
+     text-align: center;
+     margin-bottom: 30px;
+     color: #2c3e50;
+ }
+
+ .form-section {
+     margin-bottom: 30px;
+     padding-bottom: 20px;
+     border-bottom: 1px solid var(--border-color);
+ }
+
+ .form-section h2 {
+     margin-bottom: 15px;
+     color: var(--primary-color);
+     font-size: 1.4rem;
+ }
+
+ .form-group {
+     margin-bottom: 20px;
+     position: relative;
+ }
+
+ label {
+     display: block;
+     margin-bottom: 5px;
+     font-weight: 600;
+     color: #555;
+ }
+
+ input,
+ select {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid var(--border-color);
+     border-radius: 5px;
+     font-size: 16px;
+     transition: all 0.3s ease;
+ }
+
+ input:focus,
+ select:focus {
+     outline: none;
+     border-color: var(--primary-color);
+     box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+ }
+
+ .valid {
+     border-color: var(--success-color);
+ }
+
+ .invalid {
+     border-color: var(--error-color);
+ }
+
+ .warning {
+     border-color: var(--warning-color);
+ }
+
+ .feedback {
+     font-size: 14px;
+     margin-top: 5px;
+     display: none;
+ }
+
+ .error {
+     color: var(--error-color);
+     display: block;
+ }
+
+ .success {
+     color: var(--success-color);
+     display: block;
+ }
+
+ .warning-text {
+     color: var(--warning-color);
+     display: block;
+ }
+
+ .progress-indicator {
+     height: 4px;
+     width: 0%;
+     background-color: var(--primary-color);
+     transition: width 0.3s ease;
+     margin-top: 5px;
+     border-radius: 2px;
+ }
+
+ .checkbox-group {
+     display: flex;
+     align-items: center;
+     margin-bottom: 15px;
+ }
+
+ .checkbox-group input {
+     width: auto;
+     margin-right: 10px;
+ }
+
+ .btn {
+     background-color: var(--primary-color);
+     color: white;
+     border: none;
+     padding: 12px 20px;
+     border-radius: 5px;
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: 600;
+     transition: background-color 0.3s ease;
+     display: block;
+     width: 100%;
+     margin-top: 20px;
+ }
+
+ .btn:hover {
+     background-color: #2980b9;
+ }
+
+ .btn:disabled {
+     background-color: #bdc3c7;
+     cursor: not-allowed;
+ }
+
+ .conditional-field {
+     display: none;
+ }
+
+ .conditional-field.show {
+     display: block;
+ }
+
+ .password-strength {
+     margin-top: 10px;
+     height: 5px;
+     border-radius: 3px;
+     background-color: #eee;
+     overflow: hidden;
+ }
+
+ .password-strength-bar {
+     height: 100%;
+     width: 0%;
+     transition: width 0.3s ease, background-color 0.3s ease;
+ }
+
+ .password-strength-weak {
+     background-color: var(--error-color);
+     width: 33%;
+ }
+
+ .password-strength-medium {
+     background-color: var(--warning-color);
+     width: 66%;
+ }
+
+ .password-strength-strong {
+     background-color: var(--success-color);
+     width: 100%;
+ }
+
+ .suggestion {
+     font-size: 12px;
+     color: #7f8c8d;
+     margin-top: 5px;
+ }
